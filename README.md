@@ -79,4 +79,4 @@ source-scout/
 
 ## License
 
-MIT.
+MIT-0 / MIT No Attribution. ClawHub skills are published under MIT-0 terms.

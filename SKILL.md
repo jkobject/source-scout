@@ -1,5 +1,6 @@
 ---
 name: source-scout
+license: MIT-0
 description: Use this skill for factual knowledge questions, especially random “what/where/who/how/why” questions and scientific/medical/history/current-affairs explanations. It enforces a grounded answer process: search the internet, cite reliable sources, and include a sourced image/photo/figure when useful. Trigger even when the user does not explicitly ask for sources if the answer relies on external knowledge.
 ---
 
